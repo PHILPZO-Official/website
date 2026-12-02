@@ -24,6 +24,7 @@ export function FounderPage() {
 
           <div className="lg:col-span-7">
             <SectionHeader
+              as="h1"
               eyebrow={BRAND.founder.title}
               title={BRAND.founder.name}
               subtitle={`${BRAND.founder.education.degree} · ${BRAND.founder.education.location}`}

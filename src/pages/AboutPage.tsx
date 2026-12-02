@@ -38,6 +38,7 @@ export function AboutPage() {
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:items-center lg:px-12">
           <div className="lg:col-span-7">
             <SectionHeader
+              as="h1"
               eyebrow="About PHILPZO"
               title="An Emerging Technology Brand Driven by Original Thinking."
               subtitle={BRAND.aboutSummary}

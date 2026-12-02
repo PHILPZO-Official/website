@@ -1,40 +1,27 @@
 import { BRAND } from '../config/brand'
 
 interface BrandLogoProps {
-  size?: 'sm' | 'md' | 'lg' | 'hero'
-  framed?: boolean
+  size?: 'nav' | 'md' | 'lg' | 'hero'
   className?: string
 }
 
 const SIZE_CLASSES: Record<NonNullable<BrandLogoProps['size']>, string> = {
-  sm: 'h-10',
-  md: 'h-12',
-  lg: 'h-20',
+  nav: 'h-12 sm:h-14',
+  md: 'h-14',
+  lg: 'h-24',
   hero: 'w-full max-w-md',
 }
 
 /**
  * Renders the untouched official PHILPZO brand logo image with object-fit: contain
- * and original aspect ratio preserved. Never recreates, crops, or recolours the logo.
+ * and original 3:2 aspect ratio preserved. Never recreates, crops, or recolours it.
  */
-export function BrandLogo({
-  size = 'md',
-  framed = false,
-  className = '',
-}: BrandLogoProps) {
+export function BrandLogo({ size = 'md', className = '' }: BrandLogoProps) {
   return (
-    <div
-      className={`inline-flex items-center justify-center ${
-        framed
-          ? 'overflow-hidden border border-ink/12 bg-logo-black p-2 sm:p-3'
-          : ''
-      } ${className}`}
-    >
-      <img
-        src={BRAND.logo.src}
-        alt={BRAND.logo.alt}
-        className={`${SIZE_CLASSES[size]} w-auto object-contain select-none`}
-      />
-    </div>
+    <img
+      src={BRAND.logo.src}
+      alt={BRAND.logo.alt}
+      className={`${SIZE_CLASSES[size]} w-auto aspect-[3/2] object-contain select-none ${className}`}
+    />
   )
 }

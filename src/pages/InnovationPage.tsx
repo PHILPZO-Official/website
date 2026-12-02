@@ -57,6 +57,7 @@ export function InnovationPage() {
       <section className="border-b border-ink/10 bg-canvas bg-grid-dark py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <SectionHeader
+            as="h1"
             eyebrow="Innovations & Exploration"
             title="Innovation Directions & Collaborative Prototypes."
             subtitle="Explore the technology areas PHILPZO is investigating alongside founder-led and collaborative projects—with transparent status labels separating concepts from launched commercial products."
@@ -184,11 +185,24 @@ export function InnovationPage() {
                 </button>
               </div>
             ) : (
-              <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
-                {filteredProjects.map((project, idx) => (
-                  <Reveal key={project.id} delay={idx * 0.06}>
-                    <article className="group flex h-full flex-col border border-ink-dark/12 bg-white transition-colors duration-300 hover:border-brand-pink/50">
-                      <div className="relative aspect-[16/10] overflow-hidden bg-logo-black">
+            <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+              {filteredProjects.map((project, idx) => (
+                <Reveal key={project.id} delay={idx * 0.06} className={idx === 0 && filteredProjects.length === 3 ? 'lg:col-span-2' : ''}>
+                  <article
+                    className={`group flex h-full flex-col border border-ink-dark/12 bg-white transition-colors duration-300 hover:border-brand-pink/50 ${
+                      idx === 0 && filteredProjects.length === 3
+                        ? 'lg:grid lg:grid-cols-12'
+                        : ''
+                    }`}
+                  >
+                    <div
+                      className={`bg-logo-black flex flex-col ${
+                        idx === 0 && filteredProjects.length === 3
+                          ? 'lg:col-span-7'
+                          : ''
+                      }`}
+                    >
+                      <div className="relative aspect-[16/9] overflow-hidden">
                         <img
                           src={project.image}
                           alt={project.imageAlt}
@@ -202,8 +216,15 @@ export function InnovationPage() {
                       <p className="border-b border-ink-dark/10 bg-light-surface px-4 py-2 font-mono text-[10px] text-ink-dark-muted">
                         {project.imageCaption}
                       </p>
+                    </div>
 
-                      <div className="flex flex-1 flex-col justify-between p-7">
+                    <div
+                      className={`flex flex-1 flex-col justify-between p-7 ${
+                        idx === 0 && filteredProjects.length === 3
+                          ? 'lg:col-span-5 lg:p-9'
+                          : ''
+                      }`}
+                    >
                         <div>
                           <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-brand-pink">
                             {project.category}
@@ -234,31 +255,31 @@ export function InnovationPage() {
                             ))}
                           </div>
 
-                          <div className="mt-5 flex flex-wrap items-center gap-3">
-                            <a
-                              href={project.githubUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex min-h-10 items-center gap-2 bg-ink-dark px-4 py-2 text-xs font-semibold uppercase tracking-[0.15em] text-light transition-colors hover:bg-brand-pink"
-                            >
-                              <span>{project.ctaLabel}</span>
-                              <ExternalLink className="h-3.5 w-3.5" />
-                            </a>
-                            <button
-                              type="button"
-                              onClick={() => setSelectedProject(project)}
-                              className="inline-flex min-h-10 items-center gap-1.5 border border-ink-dark/25 px-4 py-2 text-xs font-medium uppercase tracking-[0.14em] text-ink-dark transition-colors hover:border-brand-pink hover:text-brand-pink"
-                            >
-                              <span>View Project</span>
-                              <ArrowRight className="h-3.5 w-3.5" />
-                            </button>
-                          </div>
+                        <div className="mt-5 flex flex-wrap items-center gap-3">
+                          <a
+                            href={project.githubUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex min-h-10 items-center gap-2 bg-ink-dark px-4 py-2 text-xs font-semibold uppercase tracking-[0.15em] text-light transition-colors hover:bg-brand-pink"
+                          >
+                            <span>{project.ctaLabel}</span>
+                            <ExternalLink className="h-3.5 w-3.5" />
+                          </a>
+                          <button
+                            type="button"
+                            onClick={() => setSelectedProject(project)}
+                            className="inline-flex min-h-10 items-center gap-1.5 border border-ink-dark/25 px-4 py-2 text-xs font-medium uppercase tracking-[0.14em] text-ink-dark transition-colors hover:border-brand-pink hover:text-brand-pink"
+                          >
+                            <span>View Project</span>
+                            <ArrowRight className="h-3.5 w-3.5" />
+                          </button>
                         </div>
                       </div>
-                    </article>
-                  </Reveal>
-                ))}
-              </div>
+                    </div>
+                  </article>
+                </Reveal>
+              ))}
+            </div>
             )}
           </div>
 

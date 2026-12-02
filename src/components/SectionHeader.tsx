@@ -7,6 +7,7 @@ interface SectionHeaderProps {
   theme?: 'dark' | 'light'
   align?: 'left' | 'center'
   accent?: 'pink' | 'orange' | 'lime'
+  as?: 'h1' | 'h2'
   className?: string
 }
 
@@ -23,11 +24,13 @@ export function SectionHeader({
   theme = 'dark',
   align = 'left',
   accent = 'pink',
+  as = 'h2',
   className = '',
 }: SectionHeaderProps) {
   const isLight = theme === 'light'
   const alignClass =
     align === 'center' ? 'text-center mx-auto items-center' : 'text-left items-start'
+  const HeadingTag = as
 
   return (
     <Reveal className={`flex flex-col max-w-3xl ${alignClass} ${className}`}>
@@ -41,13 +44,15 @@ export function SectionHeader({
           {eyebrow}
         </span>
       </div>
-      <h2
-        className={`font-serif text-3xl sm:text-4xl lg:text-5xl font-medium leading-[1.08] ${
-          isLight ? 'text-ink-dark' : 'text-ink'
-        }`}
+      <HeadingTag
+        className={`font-serif font-medium leading-[1.08] ${
+          as === 'h1'
+            ? 'text-[2.25rem] sm:text-5xl lg:text-[3.5rem]'
+            : 'text-3xl sm:text-4xl lg:text-5xl'
+        } ${isLight ? 'text-ink-dark' : 'text-ink'}`}
       >
         {title}
-      </h2>
+      </HeadingTag>
       {subtitle && (
         <p
           className={`mt-5 text-base sm:text-lg leading-relaxed max-w-2xl ${

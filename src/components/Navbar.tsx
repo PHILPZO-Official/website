@@ -52,20 +52,20 @@ export function Navbar() {
     <header
       className={`sticky top-0 z-50 w-full transition-colors duration-300 ${
         scrolled
-          ? 'border-b border-ink/12 bg-canvas/95 backdrop-blur-md'
-          : 'border-b border-ink/8 bg-canvas/88 backdrop-blur-sm'
+          ? 'border-b border-ink/12 bg-logo-black/95 backdrop-blur-md'
+          : 'border-b border-ink/10 bg-logo-black/92 backdrop-blur-sm'
       }`}
     >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-8 lg:px-12">
         <Link
           to="/"
-          className="inline-flex shrink-0 items-center focus-visible:outline-brand-pink"
+          className="inline-flex shrink-0 items-center py-1 focus-visible:outline-brand-pink"
           aria-label="PHILPZO Home"
         >
-          <BrandLogo size="sm" className="bg-logo-black px-2 py-1 border border-ink/10" />
+          <BrandLogo size="nav" />
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-6" aria-label="Primary">
+        <nav className="hidden lg:flex items-center gap-7" aria-label="Primary">
           {NAV_ITEMS.map((item) => {
             const active = isNavItemActive(item.to)
             return (
@@ -91,7 +91,7 @@ export function Navbar() {
         <div className="hidden lg:flex items-center">
           <Link
             to="/contact"
-            className="group inline-flex items-center gap-2 border border-brand-pink/80 bg-brand-pink px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.15em] text-light transition-colors hover:bg-brand-orange hover:border-brand-orange"
+            className="group inline-flex min-h-11 items-center gap-2 bg-brand-pink px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.15em] text-light transition-colors hover:bg-brand-orange"
           >
             <span>Let&apos;s Connect</span>
             <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

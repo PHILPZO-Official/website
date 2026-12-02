@@ -18,6 +18,7 @@ export function WhatWeDoPage() {
       <section className="border-b border-ink/10 bg-canvas bg-grid-dark py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <SectionHeader
+            as="h1"
             eyebrow="Technology Solutions · What We Do"
             title="Focused Technology Capabilities Built Around Real Problems."
             subtitle="PHILPZO explores eight interconnected technical disciplines—combining curiosity, structured software engineering, and practical problem-solving."

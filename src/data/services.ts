@@ -2,7 +2,7 @@ export type InnovationStage =
   | 'Concept'
   | 'Experimental Project'
   | 'In Development'
-  | 'Future Concept'
+  | 'Exploration Area'
 
 export interface InnovationCategory {
   id: string
@@ -27,128 +27,126 @@ export interface TechnologySolution {
 }
 
 /**
- * Innovation & Product Exploration Directions
- * -------------------------------------------------------------------------
- * These represent areas PHILPZO is actively exploring and prototyping.
- * None are misrepresented as launched commercial products.
+ * PHILPZO Innovation Exploration Areas (Phase 5)
+ * Clearly distinguished from launched commercial products.
  */
 export const INNOVATION_DIRECTIONS: InnovationCategory[] = [
   {
-    id: 'ai-solutions',
+    id: 'artificial-intelligence',
     index: '01',
-    title: 'Artificial Intelligence Solutions',
-    stage: 'In Development',
+    title: 'Artificial Intelligence',
+    stage: 'Exploration Area',
     description:
-      'Exploring applied machine learning, data analysis, and reasoning workflows designed to make complex information clear and actionable.',
-    focusPoints: ['Applied ML Workflows', 'Domain Decision Support', 'Transparent AI'],
+      'Exploring applied machine learning, data analysis, and intelligent decision-support systems built around transparent, real-world workflows.',
+    focusPoints: ['Applied ML', 'Data-Driven Oversight', 'Interpretable Systems'],
     image: '/images/innovation-ai-solutions.jpg',
     imageAlt:
-      'Macro photograph of matte obsidian optical glass prisms and dark lattice fins with pink and orange rim lighting representing AI exploration',
-    imageCaption: 'Conceptual Studio Visual — AI Exploration',
+      'Macro studio photograph of obsidian optical prisms and dark lattice fins with pink and orange rim lighting representing Artificial Intelligence exploration',
+    imageCaption: 'Conceptual Visual — Artificial Intelligence Exploration',
     accent: 'pink',
   },
   {
-    id: 'intelligent-software-products',
+    id: 'generative-agentic-ai',
     index: '02',
-    title: 'Intelligent Software Products',
-    stage: 'In Development',
+    title: 'Generative AI and Agentic AI',
+    stage: 'Experimental Project',
     description:
-      'Prototyping focused software systems where structured engineering and clean user interfaces solve real-world operational friction.',
-    focusPoints: ['Full-Stack Architecture', 'User-Centered Workflows', 'Iterative Builds'],
-    image: '/images/innovation-software-products.jpg',
+      'Studying prompt orchestration, multi-step agentic reasoning, and assistive workflows that keep human judgement and verification central.',
+    focusPoints: ['Agentic Workflows', 'Prompt Architecture', 'Human-in-the-Loop'],
+    image: '/images/innovation-future-concepts.jpg',
     imageAlt:
-      'Industrial studio photograph of interlocking dark anodized aluminum modules and smoked glass blocks representing modular software architecture',
-    imageCaption: 'Conceptual Studio Visual — Software Architecture',
+      'Dark basalt monoliths framing a clean horizon line of lime and amber studio light representing Generative and Agentic AI exploration',
+    imageCaption: 'Conceptual Visual — Generative & Agentic AI',
     accent: 'orange',
   },
   {
-    id: 'automation-systems',
+    id: 'intelligent-automation',
     index: '03',
-    title: 'Automation Systems',
+    title: 'Intelligent Automation',
     stage: 'Experimental Project',
     description:
-      'Investigating event-driven backend pipelines and API integrations that reduce repetitive manual work across digital workflows.',
-    focusPoints: ['Workflow Orchestration', 'API Automation', 'Data Routing'],
+      'Investigating structured backend pipelines and event-driven API integrations that streamline repetitive tracking and operational tasks.',
+    focusPoints: ['Workflow Routing', 'API Integration', 'Process Clarity'],
     image: '/images/innovation-automation.jpg',
     imageAlt:
-      'Precision brushed titanium concentric aperture rings with lime and orange alignment lines representing automated systems',
-    imageCaption: 'Conceptual Studio Visual — Precision Automation',
+      'Precision brushed dark titanium concentric rings with lime and orange alignment lines representing Intelligent Automation',
+    imageCaption: 'Conceptual Visual — Intelligent Automation',
     accent: 'lime',
   },
   {
-    id: 'digital-platforms',
+    id: 'software-products',
     index: '04',
-    title: 'Digital Platforms',
-    stage: 'Concept',
+    title: 'Software Products',
+    stage: 'In Development',
     description:
-      'Designing structured multi-user web platforms combining relational databases, authentication, and cohesive visual systems.',
-    focusPoints: ['Structured Dashboards', 'Role-Aware Systems', 'Modern Web UI'],
-    image: '/images/innovation-digital-platforms.jpg',
+      'Prototyping focused software architectures where clean full-stack engineering and deliberate design address everyday operational friction.',
+    focusPoints: ['Full-Stack Prototypes', 'Modular Architecture', 'Iterative Design'],
+    image: '/images/innovation-software-products.jpg',
     imageAlt:
-      'Stacked smoked architectural glass planes and basalt layers with subtle magenta edge refraction symbolizing layered digital platforms',
-    imageCaption: 'Conceptual Studio Visual — Layered Platforms',
+      'Industrial studio composition of interlocking anodized aluminum modules and smoked glass blocks representing Software Products',
+    imageCaption: 'Conceptual Visual — Software Product Architecture',
     accent: 'pink',
   },
   {
-    id: 'experimental-technology',
+    id: 'digital-platforms',
     index: '05',
-    title: 'Experimental Technology',
-    stage: 'Experimental Project',
+    title: 'Digital Platforms',
+    stage: 'Concept',
     description:
-      'Rapid prototyping through hackathons, studio studies, and independent technical experiments at the edge of emerging tools.',
-    focusPoints: ['Hackathon Prototypes', 'Generative Interfaces', 'Rapid R&D'],
-    image: '/images/innovation-experimental.jpg',
+      'Designing multi-user web platforms combining relational databases, secure authentication, and cohesive editorial interfaces.',
+    focusPoints: ['Structured Dashboards', 'Role-Aware Access', 'Modern Web UI'],
+    image: '/images/innovation-digital-platforms.jpg',
     imageAlt:
-      'Suspended smoked quartz geometric polyhedron refracting warm orange and magenta light over dark slate',
-    imageCaption: 'Conceptual Studio Visual — Experimental R&D',
+      'Layered planes of dark smoked glass and charcoal basalt stone with subtle magenta edge refraction representing Digital Platforms',
+    imageCaption: 'Conceptual Visual — Digital Platforms',
     accent: 'orange',
   },
   {
-    id: 'future-innovation-concepts',
+    id: 'experimental-technology',
     index: '06',
-    title: 'Future Innovation Concepts',
-    stage: 'Future Concept',
+    title: 'Experimental Technology',
+    stage: 'Experimental Project',
     description:
-      'Early conceptual blueprints examining how agentic workflows and creative software can unlock new possibilities.',
-    focusPoints: ['Agentic Exploration', 'Long-Horizon Concepts', 'Original Systems'],
-    image: '/images/innovation-future-concepts.jpg',
+      'Rapid prototyping through national hackathons, studio experiments, and independent research at the intersection of AI and software craft.',
+    focusPoints: ['Hackathon Builds', 'Interactive R&D', 'First-Principles Prototypes'],
+    image: '/images/innovation-experimental.jpg',
     imageAlt:
-      'Dark architectural basalt monoliths framing a lime-to-amber horizon line across obsidian stone',
-    imageCaption: 'Conceptual Studio Visual — Future Horizons',
+      'Suspended smoked quartz polyhedron dispersing an orange-to-magenta light ribbon over dark slate representing Experimental Technology',
+    imageCaption: 'Conceptual Visual — Experimental Technology',
     accent: 'lime',
   },
 ]
 
 /**
- * Technology Solutions — What We Do (Section 8)
+ * Technology Solutions — What We Do (Phase 5)
  */
 export const TECHNOLOGY_SOLUTIONS: TechnologySolution[] = [
   {
-    id: 'ai-ml',
+    id: 'ai-machine-learning',
     index: '01',
-    title: 'Artificial Intelligence & Machine Learning',
+    title: 'AI and Machine Learning',
     tag: 'Intelligence',
     description:
-      'Exploring predictive modeling, intelligent classification, and practical ML integrations grounded in real datasets and clear problem statements.',
-    focusNote: 'Focused on data clarity, domain relevance, and interpretable outputs.',
+      'Exploring predictive models, data classification, and intelligent workflows grounded in clean datasets and practical problem statements.',
+    focusNote: 'Data clarity, domain relevance, and measurable utility.',
   },
   {
-    id: 'genai-agentic',
+    id: 'generative-ai',
     index: '02',
-    title: 'Generative AI & Agentic AI',
-    tag: 'Reasoning Systems',
+    title: 'Generative AI',
+    tag: 'Reasoning',
     description:
-      'Studying prompt architecture, multi-step AI workflows, and assistive interfaces that augment human judgement without replacing control.',
-    focusNote: 'Built with structured guardrails, verification steps, and clear context.',
+      'Experimenting with language-model pipelines, structured context design, and assistive interfaces built for reliability over novelty.',
+    focusNote: 'Structured validation and human-centered interaction.',
   },
   {
     id: 'custom-software',
     index: '03',
     title: 'Custom Software Development',
-    tag: 'Core Systems',
+    tag: 'Engineering',
     description:
-      'Developing tailored software modules and prototypes in Python, Java, and TypeScript to address specific workflow needs cleanly.',
-    focusNote: 'Modular codebases built for readability, testing, and steady iteration.',
+      'Developing modular software systems and focused prototypes in Python, Java, and TypeScript tailored to specific domain needs.',
+    focusNote: 'Readable codebases structured for steady iteration.',
   },
   {
     id: 'web-application-dev',
@@ -156,17 +154,17 @@ export const TECHNOLOGY_SOLUTIONS: TechnologySolution[] = [
     title: 'Web Application Development',
     tag: 'Frontend Craft',
     description:
-      'Crafting responsive, accessible web interfaces with React, Vite, and Tailwind CSS paired with refined typography and purposeful motion.',
-    focusNote: 'Designed intentionally for desktop, tablet, and mobile viewports.',
+      'Building responsive, accessible web applications with React, Vite, and Tailwind CSS backed by disciplined typography and motion.',
+    focusNote: 'Intentional across desktop, tablet, and mobile screens.',
   },
   {
-    id: 'backend-apis',
+    id: 'backend-api-engineering',
     index: '05',
-    title: 'Backend Engineering & APIs',
+    title: 'Backend and API Engineering',
     tag: 'Infrastructure',
     description:
-      'Structuring REST APIs, authentication layers, and service backends using FastAPI, Flask, PostgreSQL, and MySQL.',
-    focusNote: 'Clean API contracts, relational integrity, and containerized workflows.',
+      'Architecting REST APIs, JWT authentication, and relational data schemas with FastAPI, Flask, PostgreSQL, and MySQL.',
+    focusNote: 'Clean API contracts and relational data integrity.',
   },
   {
     id: 'data-driven-solutions',
@@ -174,8 +172,8 @@ export const TECHNOLOGY_SOLUTIONS: TechnologySolution[] = [
     title: 'Data-Driven Solutions',
     tag: 'Analytics',
     description:
-      'Organizing operational, agricultural, and monitoring data into structured views that support clearer oversight and informed decisions.',
-    focusNote: 'Connecting data analysis directly to usable software interfaces.',
+      'Transforming operational, agricultural, and inspection data into structured dashboards and clearer oversight workflows.',
+    focusNote: 'Connecting raw data directly to actionable interfaces.',
   },
   {
     id: 'intelligent-automation',
@@ -183,8 +181,8 @@ export const TECHNOLOGY_SOLUTIONS: TechnologySolution[] = [
     title: 'Intelligent Automation',
     tag: 'Workflows',
     description:
-      'Streamlining tracking, reporting, and administrative handoffs through structured software logic and automated pipelines.',
-    focusNote: 'Reducing friction in recurring operational processes.',
+      'Organizing recurring administrative, tracking, and reporting tasks through integrated software workflows.',
+    focusNote: 'Less manual friction across connected operations.',
   },
   {
     id: 'digital-product-innovation',
@@ -192,7 +190,7 @@ export const TECHNOLOGY_SOLUTIONS: TechnologySolution[] = [
     title: 'Digital Product Innovation',
     tag: '0 → 1 Craft',
     description:
-      'Turning raw ideas from problem framing and domain architecture into functional prototypes through studio exploration and hackathons.',
-    focusNote: 'Uniting product thinking, software engineering, and original design.',
+      'Shaping ambitious ideas from initial problem framing and system design into working digital prototypes.',
+    focusNote: 'Uniting product clarity, engineering, and visual identity.',
   },
 ]

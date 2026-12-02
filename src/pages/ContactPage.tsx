@@ -149,6 +149,7 @@ export function ContactPage() {
       <section className="border-b border-ink/10 bg-canvas bg-grid-dark py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
           <SectionHeader
+            as="h1"
             eyebrow="Contact PHILPZO"
             title="Every Great Innovation Begins With a Conversation."
             subtitle="Have an idea, an opportunity, or a project in mind? We would love to hear from you. Connect with PHILPZO and let’s explore what we can create together."
