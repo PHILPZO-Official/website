@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #171419;
+  --color-surface: #211B20;
+  --color-card: #2B2229;
+  --color-logo-black: #0D0B0F;
+  --color-light: #F8F4F0;
+  --color-light-surface: #EFE8EC;
+  --color-ink: #F8F4F0;
+  --color-ink-muted: #B8AEB4;
+  --color-ink-dark: #171419;
+  --color-ink-dark-muted: #5C5258;
+  --color-brand-pink: #F21B69;
+  --color-brand-orange: #FF641D;
+  --color-brand-lime: #B7E51B;
+
+  --font-sans: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brand-pink);
+    outline-offset: 3px;
+  }
+}
+
+.bg-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(248, 244, 240, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(248, 244, 240, 0.04) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.bg-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(23, 20, 25, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 20, 25, 0.05) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+.brand-accent-bar {
+  background: linear-gradient(90deg, #F21B69 0%, #FF641D 62%, #B7E51B 100%);
+}
